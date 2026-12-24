@@ -1068,6 +1068,7 @@ function Settings({ profile, session, supabase, entries, wk, ALL_WEEKS, darkMode
               { label:'The Red Letters', desc:'The words of Jesus by theme — free', url:'https://redletters.eloraradiance.com/', icon:'✦' },
               { label:'Anchored Verse', desc:'Scripture for every emotion — free', url:'https://verse.eloraradiance.com/', icon:'📖' },
               { label:'The Living Planner', desc:'Faith-centered life planner', url:'https://planner.eloraradiance.com/', icon:'📓' },
+              { label:'Anchored Together', desc:'A weekly check-in for married couples', url:'https://together.eloraradiance.com/', icon:'💍' },
             ].map(app => (
               <a key={app.url} href={app.url} target="_blank" rel="noopener noreferrer" style={{ display:'flex', alignItems:'center', gap:14, padding:'13px 14px', borderRadius:12, marginBottom:8, background:T.goldF, border:`1px solid ${T.goldB}`, textDecoration:'none', transition:'all .2s' }}>
                 <span style={{ fontSize:22, flexShrink:0 }}>{app.icon}</span>
